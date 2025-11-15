@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+
+# Virtual env
+venv/
+.venv/
+.env
+.env*/
+
+
+# Git
+.git
+.gitignore
+
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# Build artifacts
+staticfiles/
